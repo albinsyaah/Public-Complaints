@@ -25,7 +25,7 @@ Follow these steps to clone this project and run it locally:
 
 ### 1. Clone Repository
 
-Clone repositori ini ke mesin lokal Anda menggunakan git:
+Clone this repository to your local machine using git:
 
 ```bash
 git clone https://github.com/Programmer-2024/Public-Complaints.git

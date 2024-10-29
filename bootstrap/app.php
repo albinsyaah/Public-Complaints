@@ -15,7 +15,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->alias([
             'isAdmin' => AdminMiddleware::class,
-            'isUser' => UserMiddleware::class,
+            'isUser' => UserMiddleware::class,            
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
